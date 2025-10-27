@@ -3,14 +3,13 @@
     <div class="card">
       <div class="card-header">
         <header>
-          <h2>TP3</h2>
+          <h2>Ejercicio Parcial</h2>
         </header>
       </div>
 
       <div class="card-body">
         <main>
-          <NavBar />
-          <RouterView />
+          <ConversorTemp />
         </main>
       </div>
     </div>
@@ -19,15 +18,14 @@
 
 <script>
   /* componente de simple archivo (template, script y style) */
-  import NavBar from './components/NavBar.vue';
+  import ConversorTemp from './components/conversorTemp.vue';
   
   export default {
     name: 'App',
     components: {
-      NavBar
+      ConversorTemp
     }
   }
-
 </script>
 
 <style scoped>
